@@ -1,5 +1,9 @@
 # babelfish
 
+<center>
+    <img src="https://32cf906.webp.li/2026/05/babelfish.png", width=120>
+</center>
+
 babelfish is a local real-time subtitle and translation app for macOS, designed for MPV and IINA users. It runs ASR, VAD, and machine translation locally, then renders live subtitles back into the player.
 
 The project is not a pure player plugin. It is a macOS companion app plus lightweight MPV/IINA adapters:
@@ -274,6 +278,12 @@ If MPV is installed, verify that the MPV Lua adapter loads inside a real MPV pro
 
 ```sh
 scripts/smoke_test_mpv.sh
+```
+
+If IINA is installed, verify that the installed IINA plugin loads in a real IINA process and creates a daemon session:
+
+```sh
+scripts/smoke_test_iina.sh
 ```
 
 MPV hotkeys:
